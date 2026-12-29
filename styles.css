@@ -1497,3 +1497,13 @@ a:focus-visible, button:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* SEO guide navigation */
+.seo-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem;margin:1.2rem auto 1.8rem;padding:.8rem;border-radius:12px;background:rgba(127,127,127,.08)}
+.seo-nav a{display:inline-block;padding:.35rem .65rem;border-radius:7px;text-decoration:none;font-size:.92rem}
+.seo-nav a:hover,.seo-nav a:focus-visible{text-decoration:underline}
+.seo-guide-intro{font-size:1.05rem;line-height:1.85}
+.seo-guide h3{margin-top:1.2rem}
+.seo-guide pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;border-radius:10px;background:#1f2937;color:#f9fafb;line-height:1.65;overflow-x:auto}
+.seo-guide ul{padding-left:1.4rem;line-height:1.8}
+.seo-guide .faq-item{margin:1rem 0}
