@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Main profile and social links page -->
   <url>
     <loc>https://amsh23.github.io/amshsocialmedia/</loc>
+    <image:image>
+      <image:loc>https://amsh23.github.io/amshsocialmedia/pics/profile.jpg</image:loc>
+      <image:title>Amir Shirkhodaee - Profile Photo</image:title>
+      <image:caption>Profile photo on Amir Shirkhodaee's official social links website.</image:caption>
+    </image:image>
   </url>
+
+  <!-- Public contact page -->
   <url>
     <loc>https://amsh23.github.io/amshsocialmedia/contact.html</loc>
   </url>
+
 </urlset>
