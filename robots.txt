@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amsh23.github.io/amshsocialmedia/sitemap.xml
