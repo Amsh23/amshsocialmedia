@@ -24,6 +24,7 @@ WARNING: Unauthorized modification is prohibited
 Copyright © 2025 Amir Shirkhodaee - All Rights Reserved
 
 ==============================================================================
+*/
 
 /* Google Fonts Import */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
@@ -1462,3 +1463,37 @@ footer {
    DIGITAL SIGNATURE: AmirShirkhodaee-SocialMediaCSS-v1.0-2025
 ==============================================================================
 */
+
+
+/* Accessible content styles for learning and support pages */
+.projects-section ul, .projects-section ol {
+    margin: 0.75rem 0 1rem 1.4rem;
+    line-height: 1.8;
+}
+.projects-section li { margin-bottom: 0.35rem; }
+.projects-section pre {
+    overflow-x: auto;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 10px;
+    background: #1f2937;
+    color: #f9fafb;
+    line-height: 1.6;
+}
+.projects-section pre code {
+    color: inherit;
+    white-space: pre;
+}
+.projects-section a { overflow-wrap: anywhere; }
+a:focus-visible, button:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
