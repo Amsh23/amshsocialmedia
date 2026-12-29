@@ -3,102 +3,111 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Python, AI & Programming Learning Projects | Amir Shirkhodaee</title>
-  <meta name="description" content="Explore Amir Shirkhodaee's hands-on learning notes and projects in Python programming, algorithms, data analysis, machine learning, computer vision, NLP, FastAPI, and ESP32 IoT.">
+  <title>Python, AI, Computer Vision & IoT Learning Notes | Amir Shirkhodaee</title>
+  <meta name="description" content="Practical learning notes and project guides by Amir Shirkhodaee: Python programming, OOP, algorithms, FastAPI, data analysis, machine learning, NLP, OpenCV, YOLO and ESP32 IoT.">
   <meta name="author" content="Amir Shirkhodaee">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://amsh23.github.io/amshsocialmedia/learning.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Python, AI & Programming Learning Projects | Amir Shirkhodaee">
-  <meta property="og:description" content="Practical programming topics, experiments and projects in Python, AI, computer vision, NLP and ESP32 IoT.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Python, AI, Computer Vision & IoT Learning Notes">
+  <meta property="og:description" content="A practical learning journal covering Python, algorithms, AI, OpenCV, NLP and ESP32 projects.">
   <meta property="og:url" content="https://amsh23.github.io/amshsocialmedia/learning.html">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Python, AI & Programming Learning Projects">
-  <meta name="twitter:description" content="Explore practical Python, AI, computer vision, NLP and IoT learning projects by Amir Shirkhodaee.">
+  <meta name="twitter:title" content="Python, AI, Computer Vision & IoT Learning Notes">
+  <meta name="twitter:description" content="Practical programming and AI project notes by Amir Shirkhodaee.">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"CollectionPage",
-    "name":"Python, AI and Programming Learning Projects",
-    "url":"https://amsh23.github.io/amshsocialmedia/learning.html",
-    "description":"A collection of practical learning topics and software experiments by Amir Shirkhodaee.",
-    "author":{"@type":"Person","name":"Amir Shirkhodaee","url":"https://amsh23.github.io/amshsocialmedia/"},
-    "about":[
-      {"@type":"Thing","name":"Python programming"},
-      {"@type":"Thing","name":"Algorithms and data structures"},
-      {"@type":"Thing","name":"Machine learning"},
-      {"@type":"Thing","name":"Computer vision"},
-      {"@type":"Thing","name":"Natural language processing"},
-      {"@type":"Thing","name":"Internet of Things"}
-    ]
-  }
+  {"@context":"https://schema.org","@type":"CollectionPage","name":"Python, AI, Computer Vision and IoT Learning Notes","url":"https://amsh23.github.io/amshsocialmedia/learning.html","description":"Practical learning notes and project guides by Amir Shirkhodaee.","author":{"@type":"Person","name":"Amir Shirkhodaee","url":"https://amsh23.github.io/amshsocialmedia/"},"inLanguage":"en"}
   </script>
 </head>
 <body>
-  <main class="container">
-    <header class="profile">
-      <h1 class="profile-name">Python, AI & Programming Learning Projects</h1>
-      <p class="character-description">A practical learning journal by Amir Shirkhodaee — a computer science student and Python developer documenting experiments, projects and skills in progress.</p>
-      <p><a href="./">← Back to profile</a></p>
-    </header>
+<main class="container">
+  <header class="profile">
+    <h1 class="profile-name">Python, AI & Programming Learning Notes</h1>
+    <p class="character-description">A practical learning journal by Amir Shirkhodaee, a computer science student and Python developer. These notes describe topics I study and experiments I build; they are educational material, not claims of professional mastery.</p>
+    <p><a href="./">← Back to profile</a> · <a href="contact.html">Contact</a></p>
+  </header>
 
-    <section class="projects-section">
-      <h2 class="section-title">Python Programming</h2>
-      <p>My Python practice focuses on readable code, object-oriented programming, debugging, working with files, APIs, and building small applications. I use these exercises to strengthen programming fundamentals and turn concepts into runnable projects.</p>
-      <ul>
-        <li>Python fundamentals, functions, modules and object-oriented programming (OOP)</li>
-        <li>Exception handling, debugging, JSON and CSV file processing</li>
-        <li>Concurrency concepts, multithreading and multiprocessing</li>
-        <li>Building APIs and web applications with FastAPI and Django</li>
-        <li>Simple desktop interfaces with Tkinter</li>
-      </ul>
-    </section>
+  <section class="projects-section">
+    <h2 class="section-title">Python Programming Fundamentals</h2>
+    <p>Python is a general-purpose programming language used in automation, web development, data analysis and artificial intelligence. My learning process starts with variables, data types, conditions, loops, functions and modules, then moves toward object-oriented programming and reusable application structure.</p>
+    <h3>Object-oriented programming (OOP)</h3>
+    <p>OOP organizes related data and behavior into classes and objects. A class defines a structure; an object is an instance of that class. Encapsulation keeps related state and methods together, inheritance can reuse behavior, and polymorphism allows different objects to respond to a common interface.</p>
+    <pre><code>class Sensor:
+    def __init__(self, name, unit):
+        self.name = name
+        self.unit = unit
 
-    <section class="projects-section">
-      <h2 class="section-title">Algorithms and Data Structures</h2>
-      <p>I am studying algorithmic problem solving and data structures as part of my computer science learning path. Topics include complexity analysis, arrays, strings, searching, sorting, recursion and core data structures. This section will grow as I publish tested examples and explanations.</p>
-    </section>
+    def describe(self):
+        return f"{self.name} is measured in {self.unit}"
 
-    <section class="projects-section">
-      <h2 class="section-title">Artificial Intelligence and Machine Learning</h2>
-      <p>My AI learning interests include machine learning, deep learning, data analysis and practical model evaluation. I explore how datasets are prepared, how models are trained and evaluated, and how results can be presented clearly.</p>
-      <ul>
-        <li>Data analysis and visualization</li>
-        <li>Machine learning workflows and model evaluation</li>
-        <li>Neural networks and deep learning fundamentals</li>
-        <li>Natural language processing (NLP) experiments</li>
-      </ul>
-    </section>
+temperature = Sensor("Temperature", "°C")
+print(temperature.describe())</code></pre>
+    <p>After writing a small example, test normal inputs, invalid inputs and edge cases. Readable names, focused methods and useful error messages make beginner projects easier to debug and maintain.</p>
+    <h3>Python files, exceptions and APIs</h3>
+    <p>File handling makes it possible to persist data between program runs. JSON is useful for structured configuration and API responses, while CSV is common for tabular data. Use <code>try</code> and <code>except</code> around operations that can fail, and avoid silently hiding unexpected errors.</p>
+    <p>For web services, an API exposes data or actions through HTTP endpoints. FastAPI is a Python framework for building APIs with type hints and automatic interactive documentation. Django is a larger web framework that includes routing, templates, authentication and an ORM.</p>
+  </section>
 
-    <section class="projects-section">
-      <h2 class="section-title">Computer Vision — VisionLab</h2>
-      <p><strong>VisionLab – Computer Vision Learning Studio</strong> is a practical project for exploring image processing and object detection. The project uses Python, OpenCV, Streamlit and YOLO-related workflows to experiment with image analysis and electronic-component recognition.</p>
-      <p>Topics explored include image color spaces, edge detection, Hough transforms, feature detection and segmentation techniques.</p>
-      <p><a href="https://github.com/Amsh23/VisionLab" target="_blank" rel="noopener noreferrer">View VisionLab on GitHub</a></p>
-    </section>
+  <section class="projects-section">
+    <h2 class="section-title">Algorithms and Data Structures</h2>
+    <p>Algorithm study is about designing a finite sequence of steps that solves a problem. Data structures organize information so operations such as lookup, insertion and deletion can be performed efficiently.</p>
+    <ul>
+      <li><strong>Arrays and lists:</strong> store ordered collections of values.</li>
+      <li><strong>Stacks and queues:</strong> model last-in-first-out and first-in-first-out workflows.</li>
+      <li><strong>Searching:</strong> linear search checks items one by one; binary search requires sorted data and repeatedly halves the search interval.</li>
+      <li><strong>Sorting:</strong> compare algorithms by their time and space complexity, not only by code length.</li>
+      <li><strong>Big O:</strong> describes how resource use grows as input size increases.</li>
+    </ul>
+    <p>A useful exercise is to implement linear search, binary search and a simple sorting algorithm, then compare their behavior on increasingly large input lists.</p>
+  </section>
 
-    <section class="projects-section">
-      <h2 class="section-title">ESP32, IoT and Embedded Projects</h2>
-      <p>I also experiment with ESP32 microcontrollers, sensors, modules, wireless communication and small Internet of Things (IoT) systems. My learning includes connecting hardware components, reading sensor data and organizing tasks in embedded projects.</p>
-    </section>
+  <section class="projects-section">
+    <h2 class="section-title">Data Analysis and Machine Learning</h2>
+    <p>A typical data-analysis workflow begins by defining a question, loading data, inspecting columns and types, checking missing values, cleaning inconsistent records, exploring distributions and communicating findings with clear visualizations.</p>
+    <p>Machine learning adds a model-training stage. Split data into training and test sets, fit preprocessing steps only on training data, choose a baseline, train a model and evaluate it on data it did not see during training. For classification, useful measures can include precision, recall, F1-score and a confusion matrix; for regression, MAE and RMSE are common choices.</p>
+    <p>Deep learning uses neural networks with multiple layers. It can be useful for images, text and other complex data, but it is not automatically better than simpler models. Dataset quality, leakage prevention and honest evaluation matter more than using a fashionable architecture.</p>
+  </section>
 
-    <section class="projects-section">
-      <h2 class="section-title">Frameworks and Tools</h2>
-      <p>Tools and technologies I have explored through coursework and projects include Python, OpenCV, Streamlit, FastAPI, Django, Tkinter, Git, GitHub, YOLO, ESP32 and CircuitPython. My experience varies by tool, and I continue to improve through hands-on practice.</p>
-    </section>
+  <section class="projects-section">
+    <h2 class="section-title">Computer Vision and OpenCV</h2>
+    <p>Computer vision is the field of making software extract information from images or video. OpenCV provides tools for loading images, changing color spaces, filtering, edge detection, feature extraction and geometric transformations.</p>
+    <ul>
+      <li><strong>Color spaces:</strong> RGB represents red, green and blue channels; HSV separates hue, saturation and value, which can make color thresholding easier.</li>
+      <li><strong>Canny edge detection:</strong> detects strong intensity changes using smoothing, gradients, non-maximum suppression and hysteresis thresholds.</li>
+      <li><strong>Hough transform:</strong> detects parameterized shapes such as lines from edge points.</li>
+      <li><strong>Object detection:</strong> models such as YOLO predict object classes and bounding boxes in an image.</li>
+    </ul>
+    <p><strong>VisionLab</strong> is my computer-vision learning studio built with Python, Streamlit, OpenCV and YOLO-related workflows. It explores image analysis and electronic-component recognition.</p>
+    <p><a href="https://github.com/Amsh23/VisionLab" target="_blank" rel="noopener noreferrer">Explore the VisionLab source code on GitHub</a></p>
+  </section>
 
-    <section class="projects-section">
-      <h2 class="section-title">Find My Work</h2>
-      <ul>
-        <li><a href="https://github.com/Amsh23" target="_blank" rel="noopener noreferrer">GitHub repositories and source code</a></li>
-        <li><a href="https://amsh23.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer">Personal developer portfolio</a></li>
-        <li><a href="https://www.linkedin.com/in/amir-shirkhodaee" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></li>
-        <li><a href="contact.html">Contact and collaboration</a></li>
-      </ul>
-      <p><a href="support.html">Support my independent learning and project work</a></p>
-    </section>
-    <footer><p>© 2026 Amir Shirkhodaee · <a href="./">Profile</a> · <a href="contact.html">Contact</a></p></footer>
-  </main>
+  <section class="projects-section">
+    <h2 class="section-title">Natural Language Processing (NLP)</h2>
+    <p>NLP focuses on processing and understanding human language. Common tasks include text cleaning, tokenization, classification, entity extraction, semantic similarity and topic detection. A good NLP experiment begins with a clearly defined task and a labeled or otherwise suitable dataset.</p>
+    <p>For a text-classification baseline, start with a simple bag-of-words or TF-IDF representation and a conventional classifier. Compare it with more advanced models only after establishing a reliable baseline and evaluation split.</p>
+  </section>
+
+  <section class="projects-section">
+    <h2 class="section-title">ESP32, CircuitPython and IoT</h2>
+    <p>The ESP32 family of microcontrollers can connect sensors and actuators to a network. An IoT prototype often reads a sensor, validates the measurement, performs a small action and optionally sends data to another device or service.</p>
+    <p>For reliable embedded projects, keep sensor-reading, communication and user-interface tasks separated. Use sensible sampling intervals, handle disconnected networks, avoid blocking delays in time-sensitive code and document each GPIO pin and electrical requirement. Always check the voltage and current limits of the board and modules before wiring them.</p>
+  </section>
+
+  <section class="projects-section">
+    <h2 class="section-title">My Projects and Learning Resources</h2>
+    <ul>
+      <li><a href="https://github.com/Amsh23/VisionLab" target="_blank" rel="noopener noreferrer">VisionLab — computer vision learning studio</a></li>
+      <li><a href="https://github.com/Amsh23" target="_blank" rel="noopener noreferrer">GitHub — source code and experiments</a></li>
+      <li><a href="https://amsh23.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer">Developer portfolio</a></li>
+      <li><a href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener noreferrer">Official Python tutorial</a></li>
+      <li><a href="https://docs.opencv.org/" target="_blank" rel="noopener noreferrer">OpenCV documentation</a></li>
+      <li><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreferrer">FastAPI documentation</a></li>
+      <li><a href="https://docs.circuitpython.org/" target="_blank" rel="noopener noreferrer">CircuitPython documentation</a></li>
+    </ul>
+    <p>For questions, collaboration or feedback, use the <a href="contact.html">contact page</a>. To support independent project work, see <a href="support.html">support options</a>.</p>
+  </section>
+  <footer><p>© 2026 Amir Shirkhodaee · <a href="./">Profile</a> · <a href="contact.html">Contact</a></p></footer>
+</main>
 </body>
 </html>
