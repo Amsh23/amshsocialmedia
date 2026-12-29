@@ -1,0 +1,21 @@
+title: Amir Shirkhodaee
+description: Python developer and computer science student sharing practical projects and learning guides in Python, AI, computer vision, NLP, data analysis, automation and ESP32 IoT.
+url: "https://amsh23.github.io"
+baseurl: "/amshsocialmedia"
+lang: en
+plugins: []
+exclude:
+  - node_modules
+  - backup_2025_06_28
+  - chat-system
+  - telegram-relay-server
+  - telegram-deeplink-bot
+  - "*.php"
+  - "*.sh"
+  - package.json
+  - package-lock.json
+  - TELEGRAM_SETUP.md
+  - TELEGRAM_SETUP_AUTO.md
+  - README.md
+  - analytics.html
+  - thankyou.html
